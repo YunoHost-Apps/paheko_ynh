@@ -1148,7 +1148,7 @@ const MAIL_SENDER = '__MAIL_SENDER__';
  * Défaut : 'auto'
  * @var null|string
  */
-//const PDF_COMMAND = 'auto';
+const PDF_COMMAND = 'weasyprint';
 
 /**
  * PRINCE_LICENSE_FILE
@@ -1221,7 +1221,7 @@ const MAIL_SENDER = '__MAIL_SENDER__';
  */
 //const CONVERSION_TOOLS = ['mupdf', 'collabora', 'ffmpeg'];
 //const CONVERSION_TOOLS = ['ssconvert'];
-const CONVERSION_TOOLS = ['ffmpeg', 'mupdf', 'ssconvert'];
+const CONVERSION_TOOLS = ['ffmpeg', 'mupdf'];
 
 /**
  * ENABLE_FILE_THUMBNAILS
